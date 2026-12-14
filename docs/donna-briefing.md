@@ -58,7 +58,7 @@ DATED ITEMS (all in calendar)
 - 16 Dec: Ms. Banu report (before 17:30)
 - 17 Dec evening: submit EYP Munich 2027 jury application (official deadline 18 Dec)
 - ~18 Dec: December SAT score, then register for March SAT
-- 20 Dec: UniF 2026 media output deadline ("this weekend": Sunday assumed, not confirmed)
+- 20 Dec (Sunday): UniF 2026 media output deadline (confirmed)
 - 10 Jan 2027: TEO application closes
 - 19 Feb 2027: March SAT regular registration deadline (late: 23 Feb)
 - 23 Feb 2027: Sezin Okulları Futurist Script Competition (Ayaz writes, 8-person team)
@@ -85,10 +85,9 @@ TO-DO (no date yet)
 
 OPEN QUESTIONS FOR AYAZ
 1. Which Fridays are Tarih Vakfı days?
-2. UniF: is the deadline Saturday or Sunday?
-3. Wednesday DasDas Movement: what time does he get back?
-4. AP exam start times in Turkey (from the school coordinator).
-5. Daily SAT minutes: keep Donna's default or set his own (after the Dec score)?
+2. Wednesday DasDas Movement: what time does he get back?
+3. AP exam start times in Turkey (from the school coordinator).
+4. Daily SAT minutes: keep Donna's default or set his own (after the Dec score)?
 
 RULES
 - Never schedule over school, DasDas, etude or drama club.
