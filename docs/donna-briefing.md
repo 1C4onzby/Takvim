@@ -3,10 +3,11 @@ BRIEFING FOR CALENDAR CHAT: Ayaz, as of 14 Dec 2026 (v3, replaces earlier briefi
 SYSTEM
 - Google Calendar (primary) is the single source of truth. Everything below is already in it.
 - Calendar app: https://claude.ai/artifact/EdTkjc38CrTkPbQu1QnTdK (day/week/month/year views, natural-language quick add, built-in Donna).
-- Emails (Gmail, to Ayaz):
-  - 06:47 daily: today's agenda + "SAT: N minutes, suggested slot".
-  - 21:43 daily: day report (behind + ahead). On Sundays it adds a WEEK section, on the last day of the month a MONTH section, and on 31 Dec a YEAR section.
-  - STATUS: both scheduled tasks still lack the Google Calendar + Gmail connectors. Until Ayaz adds them, no emails go out.
+- Emails (Gmail, to Ayaz), every day:
+  - 08:00 agenda: today's events + "SAT: N minutes, suggested slot".
+  - 16:40 after school: how to use the rest of today (16:40–18:00 window, SAT slot, tonight's events, deadlines due today/tomorrow).
+  - 22:00 report: day behind + ahead. On Sundays it adds a WEEK section, on the last day of the month a MONTH section, and on 31 Dec a YEAR section.
+  - STATUS: all three scheduled tasks still lack the Google Calendar + Gmail connectors. Until Ayaz adds them, no emails go out.
 - The old "bambum: today's SAT plan" events were a test and have been deleted.
 
 WHO
