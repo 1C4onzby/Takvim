@@ -25,7 +25,7 @@ WEEKLY FIXED EVENTS (all in calendar as recurring)
 - Tue + Thu: School drama club 20:45–22:00.
 - Wed: DasDas Movement 20:30–21:30. Blocked 17:30–21:30 (return time unknown).
 - Fri: Tarih Vakfı archive internship, Istanbul. Blocked 12:00–21:00 (returns ~21:00).
-  Really every other week, but which Fridays is STILL UNKNOWN, so every Friday is treated as busy.
+  DEFAULT: every Friday is a Tarih Vakfı day. Ayaz will say which Fridays are off; delete only those instances.
 - Sat: DasDas Acting 11:00–17:00. Blocked 08:30–17:00.
 
 GYM (3x/week, recurring)
@@ -84,10 +84,9 @@ TO-DO (no date yet)
 - EYP Kocaeli prep (not started; July)
 
 OPEN QUESTIONS FOR AYAZ
-1. Which Fridays are Tarih Vakfı days?
-2. Wednesday DasDas Movement: what time does he get back?
-3. AP exam start times in Turkey (from the school coordinator).
-4. Daily SAT minutes: keep Donna's default or set his own (after the Dec score)?
+1. Wednesday DasDas Movement: what time does he get back?
+2. AP exam start times in Turkey (from the school coordinator).
+3. Daily SAT minutes: keep Donna's default or set his own (after the Dec score)?
 
 RULES
 - Never schedule over school, DasDas, etude or drama club.
