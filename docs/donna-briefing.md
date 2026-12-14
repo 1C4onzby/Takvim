@@ -83,6 +83,13 @@ TO-DO (no date yet)
 - Set up remote computer in the dorm
 - EYP Kocaeli prep (not started; July)
 
+PENDING (AWARENESS ONLY, added 14 Dec 2026): GROUP PROJECT
+- Ayaz and 3 friends (4 people) decided to build a project together. Topic, format and friends' names: NOT DECIDED / not given.
+- Do NOT create events, tasks or reminders for it. Do NOT reserve time in the weekly plan. Do NOT guess a topic, deadline or meeting time.
+- When Ayaz gives more info, ask: (1) topic and format? (2) deadline or target date? (3) hours per week? (4) what does it replace, since the plan is already full (UniF daily, three deadlines this week, SAT, gym)? (5) does it overlap with the two open ideas (Tarih Vakfı project, high-school improv group)?
+- Existing deadlines keep priority: Banu report (16 Dec), Munich jury application (17 Dec evening), UniF (20 Dec), SAT registration after the December score. A new project may not take hours from SAT or sleep.
+- Stays in the open list until Ayaz gives a topic and a date.
+
 OPEN QUESTIONS FOR AYAZ
 1. Wednesday DasDas Movement: what time does he get back?
 2. AP exam start times in Turkey (from the school coordinator).
