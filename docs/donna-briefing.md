@@ -1,0 +1,96 @@
+BRIEFING FOR CALENDAR CHAT: Ayaz, as of 14 Dec 2026 (v3, replaces earlier briefings)
+
+SYSTEM
+- Google Calendar (primary) is the single source of truth. Everything below is already in it.
+- Calendar app: https://claude.ai/artifact/EdTkjc38CrTkPbQu1QnTdK (day/week/month/year views, natural-language quick add, built-in Donna).
+- Emails (Gmail, to Ayaz):
+  - 06:47 daily: today's agenda + "SAT: N minutes, suggested slot".
+  - 21:43 daily: day report (behind + ahead). On Sundays it adds a WEEK section, on the last day of the month a MONTH section, and on 31 Dec a YEAR section.
+  - STATUS: both scheduled tasks still lack the Google Calendar + Gmail connectors. Until Ayaz adds them, no emails go out.
+- The old "bambum: today's SAT plan" events were a test and have been deleted.
+
+WHO
+11th grade, boarding school in Gebze (Kocaeli). Family home in Istanbul.
+Wants a liberal arts BA in the US or UK, fall 2028. Acting is the main goal.
+
+DAILY FRAME
+- School: 08:40–16:40 Mon–Thu. Friday 08:40–12:00.
+- Dinner 18:00. Etude 19:00–20:30, Mon–Thu and Sun (mandatory, can study).
+  In the calendar: Tue/Thu/Sun every week; Monday only in non-DasDas weeks; no Wednesday etude (DasDas).
+- Dorm time 22:00, sleep 23:30. Dorm time is a backup slot, not a plan (some nights are D&D).
+
+WEEKLY FIXED EVENTS (all in calendar as recurring)
+- Mon, every other week: DasDas Theatre History 20:30–22:30. Blocked 17:30–00:00 (travel). ON 14 Dec, OFF 21 Dec, then alternating.
+- Tue + Thu: School drama club 20:45–22:00.
+- Wed: DasDas Movement 20:30–21:30. Blocked 17:30–21:30 (return time unknown).
+- Fri: Tarih Vakfı archive internship, Istanbul. Blocked 12:00–21:00 (returns ~21:00).
+  Really every other week, but which Fridays is STILL UNKNOWN, so every Friday is treated as busy.
+- Sat: DasDas Acting 11:00–17:00. Blocked 08:30–17:00.
+
+GYM (3x/week, recurring)
+- Tue 16:40–17:40 (from 22 Dec)
+- Fri 21:15–22:15 (from 25 Dec, after Tarih Vakfı)
+- Sun 10:00–11:00 (from 27 Dec)
+- This week only: Sat 19 Dec 20:15 and Sun 20 Dec 10:00 (2x).
+
+SAT
+- Scores: practice 1390, 1500. PSAT 1120. Nov SAT 1330. Dec SAT taken, score expected ~18 Dec. Target 1510+.
+- PLAN: as soon as the December score is out, register for the 6 March 2027 SAT.
+  Regular registration deadline 19 Feb 2027, late 23 Feb 2027 (extra fee), 23:59 US Eastern.
+  6 Mar is a SATURDAY: it clashes with DasDas Acting. Tell DasDas early. Check-in 07:45.
+- Daily SAT minutes (Donna's default, not yet agreed with Ayaz; revisit after the Dec score):
+  Mon 30 (20 on DasDas Mondays, on the commute) · Tue 30 · Wed 20 · Thu 30 · Fri 30 · Sat 30 · Sun 60 (~4 h/week).
+  An event with "SAT" in its title on a given day overrides that day's number.
+  Honest note: ~4 h/week is light for going from 1330 to 1510+. Kept low because of December deadlines.
+
+THIS WEEK (14–20 Dec): in calendar
+Mon 14: School free periods: UniF. 16:40–17:30 monologue first pass (lines on the commute). DasDas. 00:00 full run before sleep.
+Tue 15: School free periods: Banu report draft. 16:40–18:00 monologue drill. Etude: 19:00 monologue final run, 19:30 UniF. 20:45 drama club. MONOLOGUE DUE.
+Wed 16: School free periods: finish Banu report. SEND BEFORE 17:30. 16:40–17:30 UniF. DasDas.
+Thu 17: 16:40–18:00 Munich draft. Etude: 19:00 finish Munich, 19:45 UniF. SUBMIT MUNICH TONIGHT.
+Fri 18: Tarih Vakfı. Check SAT score. 19:30–21:00 optional UniF on the way back (free block). Munich official deadline.
+Sat 19: DasDas. 18:30–20:00 UniF (absorbs Friday's 1.5 h). 20:15 gym.
+Sun 20: 10:00 gym. 11:30–13:00 UniF. 14:00–15:30 Theatre History reading. 17:00 weekly review. Etude. UNIF DEADLINE.
+
+DATED ITEMS (all in calendar)
+- 15 Dec: monologue memorized (drama club 20:45)
+- 16 Dec: Ms. Banu report (before 17:30)
+- 17 Dec evening: submit EYP Munich 2027 jury application (official deadline 18 Dec)
+- ~18 Dec: December SAT score, then register for March SAT
+- 20 Dec: UniF 2026 media output deadline ("this weekend": Sunday assumed, not confirmed)
+- 10 Jan 2027: TEO application closes
+- 19 Feb 2027: March SAT regular registration deadline (late: 23 Feb)
+- 23 Feb 2027: Sezin Okulları Futurist Script Competition (Ayaz writes, 8-person team)
+- 26 Feb 2027: TMY registration via school
+- 6 Mar 2027: SAT (once registered; clashes with DasDas)
+- 3 May 2027: AP Human Geography (Session 1, morning)
+- 4 May 2027: AP Microeconomics (Session 2, afternoon)
+- 7 May 2027: AP 3-D Art and Design portfolio due, 23:59 ET = 8 May 06:59 Turkey (teacher may set earlier)
+- 10 May 2027: AP Calculus BC (Session 1, morning)
+- 12 May 2027: AP English Language and Composition (Session 1, morning)
+  AP dates verified on College Board. Exact local start times: confirm with the school AP coordinator.
+  Late testing: Human Geo 17 May, Micro 19 May, Calc BC 20 May, English Lang 21 May.
+- 7–10 Jul 2027: EYP Kocaeli 2027, Ayaz is Head Organiser (accepted; prep not yet active)
+
+TO-DO (no date yet)
+- Olympiads: TEO (by 10 Jan); maybe a math olympiad (TÜBİTAK / TMY, by 26 Feb)
+- Improve DasDas attendance
+- School GPA projects
+- Tarih Vakfı project idea that strengthens his profile
+- Passion project: high-school improv group performing in disadvantaged areas (e.g. earthquake zones)
+- Summer schools (money and time may rule them out)
+- Set up remote computer in the dorm
+- EYP Kocaeli prep (not started; July)
+
+OPEN QUESTIONS FOR AYAZ
+1. Which Fridays are Tarih Vakfı days?
+2. UniF: is the deadline Saturday or Sunday?
+3. Wednesday DasDas Movement: what time does he get back?
+4. AP exam start times in Turkey (from the school coordinator).
+5. Daily SAT minutes: keep Donna's default or set his own (after the Dec score)?
+
+RULES
+- Never schedule over school, DasDas, etude or drama club.
+- Never guess a missing date: ask Ayaz.
+- Urgent items first. No more than 3 tasks per day.
+- Dorm time (22:00–23:30) is a backup slot, not a plan.
