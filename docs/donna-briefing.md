@@ -64,6 +64,10 @@ DATED ITEMS (all in calendar)
 - 23 Feb 2027: Sezin Okulları Futurist Script Competition (Ayaz writes, 8-person team)
 - 26 Feb 2027: TMY registration via school
 - 6 Mar 2027: SAT (once registered; clashes with DasDas)
+- 15 Jan 2027 (Fri): DECUS review feedback and acceptance confirmation
+- 15 Feb 2027 (Mon): DECUS registration submission deadline
+- 1 Mar 2027 (Mon): DECUS extended abstracts for proceedings (confirm with Ayaz whether the group submits one)
+- 5–7 Apr 2027 (Mon–Wed): DECUS Conference, IN PERSON ONLY, no fee. School days; needs school permission. 5 Apr is a DasDas Theatre History week, 7 Apr is DasDas Movement. Tell DasDas early.
 - 3 May 2027: AP Human Geography (Session 1, morning)
 - 4 May 2027: AP Microeconomics (Session 2, afternoon)
 - 7 May 2027: AP 3-D Art and Design portfolio due, 23:59 ET = 8 May 06:59 Turkey (teacher may set earlier)
@@ -89,6 +93,12 @@ PENDING (AWARENESS ONLY, added 14 Dec 2026): GROUP PROJECT
 - When Ayaz gives more info, ask: (1) topic and format? (2) deadline or target date? (3) hours per week? (4) what does it replace, since the plan is already full (UniF daily, three deadlines this week, SAT, gym)? (5) does it overlap with the two open ideas (Tarih Vakfı project, high-school improv group)?
 - Existing deadlines keep priority: Banu report (16 Dec), Munich jury application (17 Dec evening), UniF (20 Dec), SAT registration after the December score. A new project may not take hours from SAT or sleep.
 - Stays in the open list until Ayaz gives a topic and a date.
+
+DECUS CONFERENCE (added 14 Dec 2026; abstract ACCEPTED)
+- Ayaz's group (4 people) had its abstract accepted for the DECUS Conference "Rooting Secondary Education: Decolonial Practices Addressing (Neo)colonial Realities". Earlier notes: axis Coloniality of Power, map analysis (projections, Eurocentric place names). Abstract language English. Session format chosen: NOT KNOWN.
+- Dated items are in the calendar (see DATED ITEMS). 15 Feb–1 Mar is crowded: SAT registration 19 Feb (late 23 Feb), Futurist Script Competition 23 Feb, TMY 26 Feb.
+- Do NOT schedule preparation time until the open DECUS questions 1–5 below are answered. Do NOT guess the location, the format or the group's plan.
+- Open DECUS questions: (1) where is the conference? (not in the call for papers) (2) is the acceptance official? confirmations go out 15 Jan (3) which session format did the group choose? (4) who attends from the group, who pays for travel, is there school support? (5) does the group submit an extended abstract by 1 Mar? (6) does Ayaz apply to chair a session?
 
 OPEN QUESTIONS FOR AYAZ
 1. Wednesday DasDas Movement: what time does he get back?
