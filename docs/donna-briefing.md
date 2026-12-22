@@ -79,6 +79,8 @@ DATED ITEMS (all in calendar)
   Late testing: Human Geo 17 May, Micro 19 May, Calc BC 20 May, English Lang 21 May.
 - 7–10 Jul 2027: EYP Kocaeli 2027, Ayaz is Head Organiser (accepted; prep not yet active)
 
+COUNTDOWN REMINDERS (22 Dec): for important dates, the 08:00 email reminds 3 weeks, 2 weeks, 1 week, 3 days and 1 day before. Email only: no extra calendar events or calendar reminders.
+
 TO-DO (no date yet)
 - CURRENT PRIORITY (22 Dec): finish the YYGS application (send 5 Jan; official deadline 6 Jan).
 - The Concord Review: next deadline 1 Feb 2027 (Summer issue); cycle 1 Feb / 1 May / 1 Aug / 1 Nov. In calendar. Confirm on tcr.org/submit.
