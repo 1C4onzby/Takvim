@@ -59,7 +59,9 @@ DATED ITEMS (all in calendar)
 - 17 Dec evening: submit EYP Munich 2027 jury application (official deadline 18 Dec)
 - ~18 Dec: December SAT score, then register for March SAT
 - 20 Dec (Sunday): UniF 2026 media output deadline (confirmed)
+- 6 Jan 2027: YYGS deadline (send 5 Jan)
 - 10 Jan 2027: TEO application closes
+- 1 Feb 2027: The Concord Review submission (Summer issue)
 - 19 Feb 2027: March SAT regular registration deadline (late: 23 Feb)
 - 23 Feb 2027: Sezin Okulları Futurist Script Competition (Ayaz writes, 8-person team)
 - 26 Feb 2027: TMY registration via school
@@ -78,11 +80,13 @@ DATED ITEMS (all in calendar)
 - 7–10 Jul 2027: EYP Kocaeli 2027, Ayaz is Head Organiser (accepted; prep not yet active)
 
 TO-DO (no date yet)
+- CURRENT PRIORITY (22 Dec): finish the YYGS application (send 5 Jan; official deadline 6 Jan).
+- The Concord Review: next deadline 1 Feb 2027 (Summer issue); cycle 1 Feb / 1 May / 1 Aug / 1 Nov. In calendar. Confirm on tcr.org/submit.
 - Olympiads: TEO (by 10 Jan); maybe a math olympiad (TÜBİTAK / TMY, by 26 Feb)
 - Improve DasDas attendance
 - School GPA projects
 - Tarih Vakfı project idea that strengthens his profile
-- Passion project: high-school improv group performing in disadvantaged areas (e.g. earthquake zones)
+- Passion project (Ayaz calls it "Dernek"): high-school improv group performing in disadvantaged areas (e.g. earthquake zones)
 - Summer schools (money and time may rule them out)
 - Set up remote computer in the dorm
 - EYP Kocaeli prep (not started; July)
