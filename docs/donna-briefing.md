@@ -20,6 +20,14 @@ DAILY FRAME
   In the calendar: Tue/Thu/Sun every week; Monday only in non-DasDas weeks; no Wednesday etude (DasDas).
 - Dorm time 22:00, sleep 23:30. Dorm time is a backup slot, not a plan (some nights are D&D).
 
+LESSONS (added 23 Dec; replaced the old "Okul" blocks; description starts with "Ders"; all of it is school time)
+- Mon: AP 3-D Art 08:40-10:00, TDE 10:10-10:50, Bireysel (Din etut) 11:10-11:50, Bireysel (Tarih etut) 12:00-12:40, IELTS 13:30-15:00, Bireysel 15:10-16:40.
+- Tue: TDE 08:40-10:00, AP Calc BC 10:10-11:50, Bireysel 12:00-12:40, AP Human Geo 13:30-14:10, AP English Lang 14:20-15:50, IELTS 16:00-16:40.
+- Wed: Bireysel 08:40-10:00, AP Calc BC 10:10-12:40 and 13:30-14:10, Bireysel 14:20-15:50, Mentorluk 16:00-16:40.
+- Thu: Bireysel 08:40-10:00, Bireysel (Felsefe etut) 10:10-10:50, IELTS 11:10-11:50, Bireysel 12:00-12:40 and 13:30-15:50, TDE 16:00-16:40.
+- Fri: AP English Lang 08:40-10:00, AP 3-D Art 10:10-11:50.
+- "Bireysel Calisma" = library free study. The etut labels in brackets mean nothing. Lessons named "Ingilizce" are called IELTS.
+
 WEEKLY FIXED EVENTS (all in calendar as recurring)
 - Mon, every other week: DasDas Theatre History 20:30–22:30. Blocked 17:30–00:00 (travel). ON 14 Dec, OFF 21 Dec, then alternating.
 - Tue + Thu: School drama club 20:45–22:00.
